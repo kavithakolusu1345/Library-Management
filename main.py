@@ -17,7 +17,7 @@ def view_books():
         print("No books available.\n")
         return
 
-    print("\n===== Library Books =====")
+    print("\n= Library Books =")
 
     for book_id, details in library.items():
         print(f"Book ID : {book_id}")
